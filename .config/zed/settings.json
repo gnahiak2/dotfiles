@@ -1,0 +1,77 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "markdown_preview": {
+    "font_family": "Monocraft"
+  },
+  "ui_font_family": "Monocraft",
+  "buffer_font_family": "Monocraft",
+  "terminal": {
+    "font_family": "Monocraft"
+  },
+  "language_models": {
+    "openai_compatible": {
+      
+    }
+  },
+  "cli_default_open_behavior": "existing_window",
+  "project_panel": {
+    "dock": "left"
+  },
+  "outline_panel": {
+    "dock": "left"
+  },
+  "collaboration_panel": {
+    "dock": "left"
+  },
+  "agent": {
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "git_panel": {
+    "dock": "left"
+  },
+  "icon_theme": "Zed (Default)",
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "Fleet Dark",
+  },
+  "agent_servers": {
+    "opencode": {
+      "default_config_options": {
+        "model": "anthropic/claude-fable-5-2"
+      },
+      "type": "registry"
+    },
+    "claude-acp": {
+      "default_config_options": {
+        "mode": "plan",
+        "model": "fable",
+        "agent": "default"
+      },
+      "type": "registry"
+    },
+    "Command Code": {
+      "default_config_options": {
+        "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "type": "custom","command": "cmd", "args": ["acp"]
+    },
+    "Oh My Pi": {
+      "default_config_options": {
+        "model": "commandcode/deepseek/deepseek-v4.1-flash"
+      },
+      "type": "custom","command": "omp", "args": ["acp"]
+    }
+  }
+}

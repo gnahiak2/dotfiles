@@ -1,0 +1,91 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "display": {
+    "separator": " ",
+  },
+  "modules": [
+    "break",
+    {
+      "type": "custom",
+      "format": "┌───────────────────Hardware───────────────────┐",
+      "outputColor": "cyan",
+    },
+    {
+      "type": "host",
+      "key": " PC ",
+      "keyColor": "red",
+    },
+    {
+      "type": "cpu",
+      "key": "│ ├ ",
+      "keyColor": "red",
+    },
+    {
+      "type": "gpu",
+      "key": "│ ├󰒆 ",
+      "keyColor": "red",
+    },
+    {
+      "type": "memory",
+      "key": "│ ├󰍛 ",
+      "keyColor": "red",
+    },
+    {
+      "type": "swap",
+      "key": "│ ├SW",
+      "keyColor": "red",
+    },
+    {
+      "type": "disk",
+      "key": "└ └ ",
+      "folders": "/",
+      "format": "{size-used} / {size-total} ({size-percentage})",
+      "keyColor": "red",
+    },
+    {
+      "type": "custom",
+      "format": "└──────────────────────────────────────────────┘",
+      "outputColor": "cyan",
+    },
+    {
+      "type": "custom",
+      "format": "┌───────────────────Software───────────────────┐",
+      "outputColor": "cyan",
+    },
+    {
+      "type": "os",
+      "key": "􀣺 OS ",
+      "keyColor": "green",
+    },
+    {
+      "type": "packages",
+      "key": "│ ├󰏖 ",
+      "keyColor": "green",
+    },
+    {
+      "type": "localip",
+      "key": "│ ├IP",
+      "keyColor": "green",
+    },
+    {
+      "type": "shell",
+      "key": "└ └ ",
+      "keyColor": "green",
+    },
+    {
+      "type": "terminal",
+      "key": "│ ├ ",
+      "keyColor": "blue",
+    },
+    {
+      "type": "terminalfont",
+      "key": "└ └ ",
+      "keyColor": "blue",
+    },
+    {
+      "type": "custom",
+      "format": "└──────────────────────────────────────────────┘",
+      "outputColor": "cyan",
+    },
+  ],
+}
