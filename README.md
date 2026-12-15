@@ -44,19 +44,7 @@ export CLAUDE_CODE_OAUTH_TOKEN="..."
 export COOLIFY_API_KEY="..."
 ```
 
-### Encrypted secrets bundle
-
-`secrets.tar.gz.age` holds the files listed in `secrets.list` (`~/.secrets`, opencode token/auth, `.npmrc`, `.wakatime.cfg`), encrypted with [age](https://github.com/FiloSottile/age) and a passphrase.
-
-```sh
-./secrets.sh encrypt          # re-bundle after changing a secret, then commit + push
-./secrets.sh decrypt          # restore on a new machine (skips files that already exist)
-./secrets.sh decrypt --force  # overwrite existing
-```
-
-Need `age` (`brew install age` / `apt install age`). **Use a long random passphrase and store it in a password manager.** If you lose it, the bundle is unrecoverable. Every pushed version stays in git history forever, so rotate the keys if the passphrase ever leaks. To include your SSH key, uncomment it in `secrets.list`.
-
-Also needed on a new machine (restored by the bundle above): `~/.config/opencode/secrets/coolify-token` (opencode's `opencode.json` reads it).
+Also needed on a new machine: `~/.config/opencode/secrets/coolify-token` (opencode's `opencode.json` reads it).
 
 Deliberately **not** in the repo: `.npmrc`, `.wakatime.cfg`, `gh/hosts.yml`, `.ssh`, opencode's `secrets/`, `service.json` (password), `auth.json` and `opencode.db`, colon3code's caches/scratch/db, shell history, the Zed prompts database, and tool state folders (`.claude`, `.cursor`, `.cargo`, `.nvm`, ...).
 
