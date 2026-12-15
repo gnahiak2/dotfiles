@@ -1,5 +1,11 @@
 # dotfiles
 
-Shell, git, and app configs. Secrets are kept out of the repo: put exports such as API keys in `~/.secrets`, which `.zshrc`/`.bashrc` source if it exists.
+Shell, git, terminal and app configs (zsh/bash, hyfetch/fastfetch, btop, Ghostty, Zed, Karabiner).
 
-Install by copying or symlinking the files into `$HOME`, for example `ln -s ~/dotfiles/.zshrc ~/.zshrc`.
+```sh
+git clone https://github.com/gnahiak2/dotfiles ~/dotfiles
+~/dotfiles/install.sh          # symlink everything (backs up existing files)
+~/dotfiles/install.sh --brew   # also install everything in the Brewfile
+```
+
+Secrets (API keys and tokens) are not in the repo. Put `export FOO=...` lines in `~/.secrets` (gitignored, mode 600), which `.zshrc`/`.bashrc` source.

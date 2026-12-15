@@ -1,0 +1,17 @@
+{
+  "title": "F4 opens T3 Code",
+  "rules": [
+    {
+      "description": "F4 / Spotlight key → open T3 Code",
+      "manipulators": [
+        {
+          "type": "basic",
+          "from": { "key_code": "f4" },
+          "to": [
+            { "software_function": { "open_application": { "file_path": "/Applications/T3 Code.app" } } }
+          ]
+        }
+      ]
+    }
+  ]
+}
