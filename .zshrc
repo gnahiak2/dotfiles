@@ -21,7 +21,7 @@ eval "$(terminal-wakatime init)"
 . "$HOME/.cargo/env"
 
 # pnpm setup
-export PNPM_HOME='/Users/kaihang/Library/pnpm'
+case "$(uname)" in Darwin) export PNPM_HOME="$HOME/Library/pnpm" ;; *) export PNPM_HOME="$HOME/.local/share/pnpm" ;; esac
 case ":$PATH:" in
   *":$PNPM_HOME/bin:"*) ;;
   *) export PATH="$PNPM_HOME/bin:$PATH" ;;
@@ -29,8 +29,8 @@ esac
 # pnpm end
 
 # Rust / ESP Toolchain paths
-export PATH="/Users/kaihang/.rustup/toolchains/esp/xtensa-esp-elf/esp-16.1.0_20260609/xtensa-esp-elf/bin:$PATH"
-export LIBCLANG_PATH="/Users/kaihang/.rustup/toolchains/esp/xtensa-esp32-elf-clang/esp-21.1.3_20260408/esp-clang/lib"
+export PATH="$HOME/.rustup/toolchains/esp/xtensa-esp-elf/esp-16.1.0_20260609/xtensa-esp-elf/bin:$PATH"
+export LIBCLANG_PATH="$HOME/.rustup/toolchains/esp/xtensa-esp32-elf-clang/esp-21.1.3_20260408/esp-clang/lib"
 
 # CLI Aliases
 alias oc='opencode'
@@ -53,10 +53,10 @@ export DISABLE_TELEMETRY=1
 export T3CODE_TELEMETRY_ENABLED=false
 
 # opencode
-export PATH=/Users/kaihang/.opencode/bin:$PATH
+export PATH=$HOME/.opencode/bin:$PATH
 
 # bun completions
-[ -s "/Users/kaihang/.bun/_bun" ] && source "/Users/kaihang/.bun/_bun"
+[ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"
 
 # bun
 export BUN_INSTALL="$HOME/.bun"
@@ -71,7 +71,7 @@ alias iwanttocheese='echo "let us cheese"'
 alias zrl='echo "i want to cheese"'
 
 # Vite+ bin (https://viteplus.dev)
-. "/Users/kaihang/.config/vite-plus/env"
+[ -f "$HOME/.config/vite-plus/env" ] && . "$HOME/.config/vite-plus/env"
 
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm

@@ -1,4 +1,4 @@
 . "$HOME/.cargo/env"
 
 # Vite+ bin (https://viteplus.dev)
-. "/Users/kaihang/.config/vite-plus/env"
+[ -f "$HOME/.config/vite-plus/env" ] && . "$HOME/.config/vite-plus/env"

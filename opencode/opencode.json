@@ -1,0 +1,17 @@
+{
+  "mcp": {
+    "coolify": {
+      "type": "remote",
+      "url": "https://panel.gnahiak2.dev/mcp",
+      "headers": {
+        "Authorization": "Bearer {file:~/.config/opencode/secrets/coolify-token}"
+      },
+      "enabled": true
+    }
+  },
+  "lsp": false,
+  "autoupdate": "notify",
+  "plugins": [
+    "opencode-cmd-provider"
+  ]
+}

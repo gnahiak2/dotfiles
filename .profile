@@ -2,7 +2,7 @@
 
 
 # Added by Antigravity CLI installer
-export PATH="/Users/kaihang/.local/bin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
 
 # Vite+ bin (https://viteplus.dev)
-. "/Users/kaihang/.config/vite-plus/env"
+[ -f "$HOME/.config/vite-plus/env" ] && . "$HOME/.config/vite-plus/env"
